@@ -1,1 +1,1 @@
-Welcome to the monster-cards-experiments wiki!
+Welcome to our little resources and experiments sections :)
