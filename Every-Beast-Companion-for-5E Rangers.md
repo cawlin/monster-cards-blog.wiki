@@ -1,5 +1,3 @@
-*Every Beast Companion for 5E Rangers*
-
 * [Download as a CSV](https://github.com/cawlin/monster-cards-blog/blob/master/5e-beast-companions.csv)
 * [Read blog post about this table](https://medium.com)
 
